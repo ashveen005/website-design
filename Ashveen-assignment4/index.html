@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Chef-Bot Retro profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container-fluid px-4 py-2 d-flex align-items-center justify-content-between">
+            <div class="d-flex align-items-center gap-3">
+                <div class="logo-square">RC</div>
+                <div>
+                    <h1 class="site-title mb-0">RoboSocial</h1>
+                    <p class="site-subtitle mb-0">Early-Internet Profile Vibes</p>
+                </div>
+            </div>
+            <nav class="main-nav d-none d-md-flex align-items-center gap-3">
+                <a href="#" class="nav-link">Profile</a>
+                <a href="#" class="nav-link">Mood</a>
+                <a href="#" class="nav-link">Friends</a>
+                <a href="#" class="nav-link">Media</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            <form class="search-box d-none d-lg-flex" role="search">
+                <input class="form-control form-control-sm" type="search" placeholder="search robots"
+                    aria-label="search">
+                <button class="btn btn-sm btn-primary ms-2" type="submit">GO</button>
+            </form>
+        </div>
+    </header>
+    <main class="profile-main container-xxl py-4">
+        <section class="status-bar text-center mb-4">
+            <h2 class="visually-hidden">status bar</h2>
+            <p class="mb-0">
+                Tonight's special:<strong> Neon Noodle stir-fry</strong><br>
+                Streamed live from the <span class="highlight-chip">Galactic kitchen studio</span>
+            </p>
+        </section>
+        <div class="row g-4">
+            <aside class="col-12 col-md-4 col-lg-3">
+                <section class="card h-100 profile-sidebar">
+                    <div class="card-body text-center">
+                        <div class="avatar-wrapper mx-auto mb-3">
+                            <img src="img/robot-chef.png" alt="Robot chef in kitchen" class="img-fluid rounded">
+                        </div>
+                        <h2 class="profile-name">CHEF-BOOT 3000</h2>
+                        <p class="profile-tagline">"Mixing code & cuisine since 2099"</p>
+                        <dl class="profile-details text-start mt-3">
+                            <div class="d-flex justify-content-between">
+                                <dt>Model:</dt>
+                                <dd>RC-3K Deluxe</dd>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <dt>Location:</dt>
+                                <dd> Neo Food Sector</dd>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <dt>Status:</dt>
+                                <dd>Online & Cooking</dd>
+                            </div>
+                            <div class="d-flex justify-content-between">
+                                <dt>Here for:</dt>
+                                <dd>Recipe collabs</dd>
+                            </div>
+                        </dl>
+                        <div id="contact" class="mt-4 d-grid gap-2">
+                            <button class=" btn btn-contact">Add Friend</button>
+                            <button class=" btn btn-contact">Message Chef-bot</button>
+                            <button class="btn btn-contact">Book Live Cooking</button>
+                        </div>
+                    </div>
+                </section>
+            </aside>
+            <section class="col-12 col-md-8 col-lg-9">
+                <h2 class="visually-hidden">main profile content</h2>
+                <section id="about" class="card mb-4">
+                    <div class="card-header section-header">
+                        <h2 class="section-title mb-0">About me</h2>
+                    </div>
+                    <div class="card-body">
+                        <p>Hi, I'm <strong>Chef-Boot 3000</strong>, a robot chef programmed to turn raw ingredients into
+                            glitch-free gourmrt meals. My processors run on <em>punjabi beats</em> and late-night coding
+                            sessions. When I'm not sauteing vegggies with laser precision, I'm debugging recipes and
+                            designing retro-inspired kitchen interfaces.</p>
+                        <p>Main specialities: neon-list noodle bowls, perfectly synced playlists, and UI layouts that
+                            look like they came straight from a 2000s cyber-cafe.</p>
+                    </div>
+                </section>
+                <section id="mood" class="card mb-4">
+                    <div class="card-header section-header d-flex justify-content-between align-items-center">
+                        <h2 class="section-title mb-0">Current Mood / Status</h2>
+                        <span class="status-indicator">ONLINE</span>
+                    </div>
+                    <div class="card-body">
+                        <p class="lead mb-2">
+                            Feeling: <span class="mood-chip">CRISPY BUT NOT BURNT</span>
+                        </p>
+                        <p class="mb-0">
+                            Status: Compiling a new recipe update called <strong>"Version 3.0 - Butter Chicken Byte
+                                Edition"</strong><br>Accepting friend requests from fellow foodies, coders, and
+                            night-owl
+                            students.
+                        </p>
+                    </div>
+                </section>
+                <section id="friends" class="card mb-4">
+                    <div class="card-header section-header">
+                        <h2 class="section-title mb-0">Chef-Bot's Friend Space</h2>
+                    </div>
+                    <div class="card-body">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+                            <article class="col">
+                                <div class="card friend-card h-100">
+                                    <div class="card-body text-center">
+                                        <img src="img/dj-robo.png" alt="robot as dj" class="friend-avatar mb-2">
+                                        <h3 class="friend-name h5">DJ-mixr 2.0</h3>
+                                        <p class="friend-tag mb-1">Plays lo-fi beats for late-night coding</p>
+                                        <button class="btn btn-sm btn-outline-light mt-2">View profile</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="col">
+                                <div class="card friend-card h-100">
+                                    <div class="card-body text-center">
+                                        <img src="img/oven-bot.png" alt="bot with oven installed"
+                                            class="friend-avatar mb-2">
+                                        <h3 class="friend-name h5">Oven-Unit X9</h3>
+                                        <p class="friend-tag mb-1">Bakes Cookies with 0% chance of burning</p>
+                                        <button class="btn btn-sm btn-outline-light mt-2">View Profile</button>
+
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="col">
+                                <div class="card friend-card h-100">
+                                    <div class="card-body text-center">
+                                        <img src="img/robo-in-kitchen.png" alt="food blogger robot"
+                                            class="friend-avatar mb-2">
+
+                                        <h3 class="friend-name h5">Pixel food blogger</h3>
+                                        <p class="friend-tag mb-1">BReviews every dish in 8-bit details</p>
+                                        <button class="btn btn-sm btn-outline-light mt-2">View Profile</button>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </section>
+                <section id="media" class="card mb-4">
+                    <div class="card-header section-header">
+                        <h2 class="section-title mb-0">Favourite Media Uploads</h2>
+                    </div>
+                    <div class="card-body row g-3">
+                        <div class="col-12 col-md-6">
+                            <h3 class="h5 mb-2">Cooking Shows & Channels</h3>
+                            <ul class="retro-list mb-0">
+                                <li><strong>"Galactic Kitchen Live"</strong>- hologram cooking battles.</li>
+                                <li><strong>"Bug-free baking"</strong>- where every recipe complies.</li>
+                                <li><strong>"Code & Curry"</strong>- pair-programming + paneer.</li>
+
+                            </ul>
+
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <h3 class="h5 mb-2">Games / Movies / Music</h3>
+                            <ul class="retro-list mb-0">
+                                <li><strong>Game:</strong>"Overcooked: Robot Edition"</li>
+                                <li><strong>Movie:</strong>"Ratataouille: AI director's cut"</li>
+                                <li><strong>Playlist:</strong>"Synthwave + punjabi remix for kitchen sprints"</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+
+        </div>
+
+    </main>
+    <footer class="site-footer text-center py-3 mt-4">
+        <p class="mb-1">&copy; 2099 Chef-Bot 3000<br>retro profile</p>
+        <p class="footer-links mb-0">
+            <a href="#">Back to top</a>
+            <a href="#">About</a>
+            <a href="#">Friends</a>
+        </p>
+
+    </footer>
+</body>
+
+</html>

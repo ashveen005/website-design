@@ -1,0 +1,240 @@
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(circle at top, #324d7b 0, #0f1c36 55%);
+    color: white;
+}
+
+.site-header {
+    border-bottom: 0.15rem solid #283656;
+    box-shadow: 0 0.1rem 0.6rem rgba(0, 0, 0, 0.8);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(10px);
+
+
+}
+
+.site-title {
+    font-size: 0.7rem;
+    opacity: 0.8;
+
+}
+
+.logo-square {
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 0.3rem;
+    border: 0.15rem solid #283656;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Press start 2P", cursive;
+    font-size: 0.7rem;
+    color: whitesmoke;
+    background: black;
+}
+
+.main-nav .nav-link {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #ececff;
+    padding: 0.25rem 0.75rem;
+    border-radius: 60rem;
+
+
+}
+
+.main-nav .nav-link:hover,
+.main-nav .nav-link:focus {
+    background: black;
+    color: green;
+    text-decoration: none;
+}
+
+.search-box input {
+    background: #4ff0c9;
+    border-color: #283657;
+    color: whitesmoke;
+}
+
+.status-bar {
+    background: rgba(3, 9, 28, 0.9);
+    color: lavender;
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+    border: 0.06rem solid grey;
+    font-size: 0.9rem;
+}
+
+.highlight-chip {
+    background: #1f2973;
+    border-radius: 60rem;
+    padding: 0.1rem 0.8rem;
+    border: 0.06rem solid #283657;
+}
+
+.profile-main {
+    max-width: 72rem;
+}
+
+.profile-sidebar {
+    background: black;
+    border: 0.3rem solid #283657;
+}
+
+.profile-name {
+    font-size: 1.3rem;
+    margin-top: 0.5rem;
+    font-family: "Press start 2P", cursive;
+    color: white;
+}
+
+.profile-tagline {
+    font-size: 0.9rem;
+    color: #d0e0ff;
+    text-shadow: 0 0 6px black;
+}
+
+.profile-details dt {
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: white;
+}
+
+.profile-details dd {
+    margin: 0;
+    font-size: 0.8rem;
+    color: white;
+}
+
+.btn-contact {
+    background: #4ff0c9;
+    color: #020617;
+    border-radius: 60rem;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    box-shadow: 0 0.2rem 0.6rem rgba(0, 0, 0, 0.7);
+}
+
+.btn-contact:hover,
+.btn-contact:focus {
+    background: #9cfffa;
+    box-shadow: 0 0.35rem 0.8rem rgba(0, 0, 0, 0.8);
+    outline: 0.08rem solid black;
+    outline-offset: 0.04rem;
+
+}
+
+.card {
+    background-color: #10182b;
+    border: 0.06rem solid #283657;
+    border-radius: 0.6rem;
+
+}
+
+.card-body {
+    color: white;
+}
+
+.section-header {
+    background: rgba(10, 21, 48, 0.95);
+    border-bottom: 0.6rem solid #283657;
+}
+
+.section-title {
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: white;
+}
+
+.status-indicator {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.9rem;
+    border-radius: 60rem;
+    background: #16a34a;
+    color: #ecfdf5;
+}
+
+.mood-chip {
+    background: rgba(79, 240, 201, 0.08);
+    border-radius: 60rem;
+    border: 1px solid #4ff0c9;
+    padding: 0.25rem 0.9rem;
+    font-family: "Press start 2P", cursive;
+
+}
+
+.retro-list {
+    padding-left: 1.2rem;
+    font-size: 0.95rem;
+}
+
+.retro-list li {
+    margin-top: 0.3rem;
+}
+
+.friend-card {
+    background: linear-gradient(145deg, #101827, #141f35);
+    border: 0.08rem solid #1f2937;
+}
+
+.friend-card:hover {
+    border-color: #4ff0c9;
+    box-shadow: 0 0.4rem 0.9rem rgba(0, 0, 0, 0.8);
+}
+
+.friend-avatar {
+    width: 4.5rem;
+    height: 4.5rem;
+    border-radius: 50%;
+    border: 0.12rem solid #ffe66d;
+}
+
+.friend-name {
+    margin-bottom: 0.1rem;
+}
+
+.friend-tag {
+    font-size: 0.85rem;
+    color: #dde7ff;
+}
+
+.site-footer {
+    background: #020617;
+    border-top: 0.06rem solid #283657;
+    font-size: 0.85rem;
+}
+
+.footer a {
+    margin: 0 1rem;
+}
+
+.footer-links a {
+    color: #f4f8ff;
+    text-decoration: none;
+    padding: 0 0.3rem;
+
+}
+
+.footer-links a:hover {
+    color: green;
+    text-decoration: underline;
+    text-shadow: 0 0 0.3rem rgba(255, 230, 109, 0.9);
+}
+
+
+.status-bar {
+    font-size: 0.8rem;
+}
+
+.profile-main {
+    padding-inline: 1rem;
+}
